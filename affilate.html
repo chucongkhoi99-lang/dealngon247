@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DealNgon247 - Săn Deal Ngon Mỗi Ngày | TikTok & Shopee</title>
+  <meta name="description" content="DealNgon247 - Trang tổng hợp deal hot, khuyến mãi ngon nhất từ TikTok Shop và Shopee. Tiết kiệm thông minh, mua sắm thỏa thích!">
+  <meta name="keywords" content="deal ngon, khuyến mãi, shopee, tiktok shop, giảm giá, săn deal">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="DealNgon247 - Săn Deal Ngon Mỗi Ngày">
+  <meta property="og:description" content="Tổng hợp deal hot nhất từ TikTok Shop và Shopee">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://dealngon247.com">
+  <link rel="canonical" href="https://dealngon247.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&family=Baloo+2:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header" id="header">
+  <div class="container">
+    <div class="header-inner">
+      <a href="/" class="logo" aria-label="DealNgon247 Trang Chủ">
+        <span class="logo-icon">🔥</span>
+        <span class="logo-text">Deal<span class="logo-accent">Ngon</span>247</span>
+      </a>
+      <nav class="nav" aria-label="Menu chính">
+        <a href="/thoi-trang-nam" class="nav-link active">Thời Trang Nam</a>
+        <a href="/lam-dep" class="nav-link">Làm Đẹp</a>
+        <a href="/do-gia-dung" class="nav-link">Đồ Gia Dụng</a>
+        <a href="/do-cong-nghe" class="nav-link">Đồ Công Nghệ</a>
+        <a href="/an-vat" class="nav-link">Ăn Vặt</a>
+        <a href="/blog" class="nav-link">Blog</a>
+        <a href="/khuyen-mai-hot" class="btn-hot">🔥 Khuyến Mãi Hot</a>
+      </nav>
+      <div class="header-actions">
+        <button class="btn-auth" id="btnLogin" onclick="openModal('loginModal')">Đăng Nhập</button>
+        <button class="btn-auth btn-register" onclick="openModal('registerModal')">Đăng Ký</button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- MOBILE NAV -->
+<div class="mobile-nav" id="mobileNav">
+  <a href="/thoi-trang-nam">Thời Trang Nam</a>
+  <a href="/lam-dep">Làm Đẹp</a>
+  <a href="/do-gia-dung">Đồ Gia Dụng</a>
+  <a href="/do-cong-nghe">Đồ Công Nghệ</a>
+  <a href="/an-vat">Ăn Vặt</a>
+  <a href="/blog">Blog</a>
+  <a href="/khuyen-mai-hot" class="hot">🔥 Khuyến Mãi Hot</a>
+</div>
+
+<!-- HERO BANNER -->
+<section class="hero" aria-label="Deal Hot Hôm Nay">
+  <div class="hero-inner">
+    <div class="hero-content">
+      <div class="hero-badge">⭐ Deal Hot Hôm Nay</div>
+      <h1 class="hero-title">Săn Deal Ngon<br>Mỗi Ngày!</h1>
+      <div class="hero-discount">
+        <span class="discount-label">Giảm Sốc Đến</span>
+        <span class="discount-value">50%</span>
+      </div>
+      <p class="hero-desc">Tổng hợp deal chất nhất từ TikTok Shop & Shopee — tiết kiệm thật, mua vui thật!</p>
+      <div class="hero-btns">
+        <a href="#san-pham-trending" class="btn-tiktok">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.32 6.32 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V9.14a8.16 8.16 0 004.77 1.52V7.22a4.85 4.85 0 01-1-.53z"/></svg>
+          Xem TikTok
+        </a>
+        <a href="#san-pham-trending" class="btn-shopee">
+          <span>🛒</span> Shopee
+        </a>
+      </div>
+    </div>
+    <div class="hero-image">
+      <div class="hero-img-grid">
+        <div class="hero-product">⌚</div>
+        <div class="hero-product">🎧</div>
+        <div class="hero-product">🍳</div>
+        <div class="hero-product">💄</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRENDING PRODUCTS -->
+<section class="section" id="san-pham-trending" aria-label="Sản phẩm trending">
+  <div class="container">
+    <h2 class="section-title">Sản Phẩm Trending</h2>
+    <div class="products-grid" id="productsGrid">
+      <!-- Products injected by JS -->
+    </div>
+  </div>
+</section>
+
+<!-- FEATURED CATEGORIES -->
+<section class="section section-gray" aria-label="Danh mục nổi bật">
+  <div class="container">
+    <h2 class="section-title">Danh Mục Nổi Bật</h2>
+    <div class="categories-slider-wrap">
+      <button class="slider-btn prev" onclick="slideCategories(-1)" aria-label="Trước">&#8249;</button>
+      <div class="categories-slider" id="categoriesSlider">
+        <a href="/thoi-trang-nam" class="category-card">
+          <div class="cat-img">👕</div>
+          <span>Thời Trang Nam</span>
+        </a>
+        <a href="/thoi-trang-nu" class="category-card">
+          <div class="cat-img">👗</div>
+          <span>Thời Trang Nữ</span>
+        </a>
+        <a href="/do-gia-dung" class="category-card">
+          <div class="cat-img">🏠</div>
+          <span>Đồ Gia Dụng</span>
+        </a>
+        <a href="/do-cong-nghe" class="category-card">
+          <div class="cat-img">📱</div>
+          <span>Đồ Công Nghệ</span>
+        </a>
+        <a href="/lam-dep" class="category-card">
+          <div class="cat-img">💄</div>
+          <span>Làm Đẹp</span>
+        </a>
+        <a href="/an-vat" class="category-card">
+          <div class="cat-img">🍿</div>
+          <span>Ăn Vặt</span>
+        </a>
+        <a href="/the-thao" class="category-card">
+          <div class="cat-img">⚽</div>
+          <span>Thể Thao</span>
+        </a>
+      </div>
+      <button class="slider-btn next" onclick="slideCategories(1)" aria-label="Sau">&#8250;</button>
+    </div>
+  </div>
+</section>
+
+<!-- BLOG REVIEWS -->
+<section class="section" id="review-moi-nhat" aria-label="Review mới nhất">
+  <div class="container">
+    <h2 class="section-title">Review Mới Nhất</h2>
+    <div class="blog-grid" id="blogGrid">
+      <!-- Blog posts injected by JS -->
+    </div>
+  </div>
+</section>
+
+<!-- FEATURED PRODUCT DETAIL -->
+<section class="section section-gray" aria-label="Sản phẩm nổi bật">
+  <div class="container">
+    <div class="product-detail-card" id="featuredProduct">
+      <div class="pd-image">
+        <div class="pd-img-placeholder">🧹</div>
+        <div class="pd-btns">
+          <a href="#" class="btn-shopee-outline">🛒 Xem Trên Shopee</a>
+          <a href="#" class="btn-tiktok-outline">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.32 6.32 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V9.14a8.16 8.16 0 004.77 1.52V7.22a4.85 4.85 0 01-1-.53z"/></svg>
+            Xem Trên TikTok
+          </a>
+        </div>
+      </div>
+      <div class="pd-info">
+        <h2 class="pd-name">Máy Hút Bụi Không Dây XYZ</h2>
+        <div class="pd-prices">
+          <div class="pd-price-row">
+            <span class="price-shopee">🛒 <strong>089,000đ</strong></span>
+            <a href="#" class="btn-sm-tiktok">Xem fum</a>
+          </div>
+          <div class="pd-price-row">
+            <span class="price-tiktok">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.32 6.32 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V9.14a8.16 8.16 0 004.77 1.52V7.22a4.85 4.85 0 01-1-.53z"/></svg>
+              <strong>£50,000</strong>
+            </span>
+            <a href="#" class="btn-sm-black">TikTok</a>
+          </div>
+        </div>
+        <div class="pd-buy-btns">
+          <a href="#" class="btn-buy-shopee">🛒 Mua Ngay Trên Shopee</a>
+          <a href="#" class="btn-buy-tiktok">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.32 6.32 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V9.14a8.16 8.16 0 004.77 1.52V7.22a4.85 4.85 0 01-1-.53z"/></svg>
+            Mua Ngay Trên TikTok
+          </a>
+        </div>
+        <div class="pd-pros-cons">
+          <div class="pros">
+            <h4>✅ Ưu Điểm</h4>
+            <ul>
+              <li>Động cơ mạnh, hút sạch mọi bụi bẩn</li>
+              <li>Dung lượng pin lớn, dùng lâu</li>
+              <li>Giặt đệm thảm tốt hơn</li>
+            </ul>
+          </div>
+          <div class="cons">
+            <h4>❌ Nhược Điểm</h4>
+            <ul>
+              <li>Hơi cồng kềnh mang đi</li>
+              <li>Tiếng ồn hơi lớn khi dùng</li>
+              <li>Tăng thêm stieves thêm giường</li>
+            </ul>
+          </div>
+        </div>
+        <div class="pd-more-btns">
+          <a href="#" class="btn-shopee-outline">🛒 Xem Trên Shopee</a>
+          <a href="#" class="btn-tiktok-outline">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.32 6.32 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V9.14a8.16 8.16 0 004.77 1.52V7.22a4.85 4.85 0 01-1-.53z"/></svg>
+            Xem Trên TikTok
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROMO BANNERS -->
+<section class="section" aria-label="Ưu đãi">
+  <div class="container">
+    <div class="promo-row">
+      <div class="promo-card promo-orange">
+        <span class="promo-label">Ưu Đãi Hôm Nay:</span>
+        <strong>Giảm Ngay 50%</strong>
+        <div class="promo-input-row">
+          <input type="text" placeholder="Nhận Bội Ngay" class="promo-input">
+          <a href="/khuyen-mai-hot" class="promo-btn">Đọc Ngay</a>
+        </div>
+      </div>
+      <div class="promo-card promo-dark">
+        <span class="promo-label">🏆 Nhận Deal Hot – Đăng Ký Nhận Ngay</span>
+        <div class="promo-input-row" id="emailForm">
+          <input type="email" placeholder="Nhập email của bạn" class="promo-input" id="emailInput">
+          <button class="promo-btn-submit" onclick="submitEmail()">Đăng Ký</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="/" class="logo">
+          <span class="logo-icon">🔥</span>
+          <span class="logo-text">Deal<span class="logo-accent">Ngon</span>247</span>
+        </a>
+        <p>Tổng hợp deal hot nhất từ TikTok Shop & Shopee. Tiết kiệm thật, mua vui thật mỗi ngày!</p>
+        <div class="socials">
+          <a href="https://facebook.com" class="social-btn" aria-label="Facebook">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          </a>
+          <a href="https://twitter.com" class="social-btn" aria-label="Twitter">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/></svg>
+          </a>
+          <a href="https://youtube.com" class="social-btn" aria-label="YouTube">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M23.495 6.205a3.007 3.007 0 00-2.088-2.088c-1.87-.501-9.396-.501-9.396-.501s-7.507-.01-9.396.501A3.007 3.007 0 00.527 6.205a31.247 31.247 0 00-.522 5.805 31.247 31.247 0 00.522 5.783 3.007 3.007 0 002.088 2.088c1.868.502 9.396.502 9.396.502s7.506 0 9.396-.502a3.007 3.007 0 002.088-2.088 31.247 31.247 0 00.5-5.783 31.247 31.247 0 00-.5-5.805zM9.609 15.601V8.408l6.264 3.602z"/></svg>
+          </a>
+          <a href="https://tiktok.com" class="social-btn" aria-label="TikTok">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.32 6.32 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V9.14a8.16 8.16 0 004.77 1.52V7.22a4.85 4.85 0 01-1-.53z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h3>Danh Mục</h3>
+        <ul>
+          <li><a href="/thoi-trang-nam">Thời Trang Nam</a></li>
+          <li><a href="/thoi-trang-nu">Thời Trang Nữ</a></li>
+          <li><a href="/do-gia-dung">Đồ Gia Dụng</a></li>
+          <li><a href="/do-cong-nghe">Đồ Công Nghệ</a></li>
+          <li><a href="/lam-dep">Làm Đẹp</a></li>
+          <li><a href="/an-vat">Ăn Vặt</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h3>Hỗ Trợ</h3>
+        <ul>
+          <li><a href="/ve-chung-toi">Về Chúng Tôi</a></li>
+          <li><a href="/lien-he">Liên Hệ</a></li>
+          <li><a href="/chinh-sach-bao-mat">Chính Sách Bảo Mật</a></li>
+          <li><a href="/dieu-khoan-su-dung">Điều Khoản Sử Dụng</a></li>
+          <li><a href="/blog">Blog</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h3>Tài Khoản</h3>
+        <ul>
+          <li><a href="#" onclick="openModal('loginModal')">Đăng Nhập</a></li>
+          <li><a href="#" onclick="openModal('registerModal')">Đăng Ký</a></li>
+          <li><a href="/tai-khoan/yeu-thich">Sản Phẩm Yêu Thích</a></li>
+          <li><a href="/tai-khoan/thong-bao">Thông Báo Deal</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 DealNgon247. All rights reserved. | Website tổng hợp deal từ TikTok Shop & Shopee.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ==================== MODALS ==================== -->
+
+<!-- LOGIN MODAL -->
+<div class="modal-overlay" id="loginModal" onclick="closeModalOutside(event, 'loginModal')">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal('loginModal')" aria-label="Đóng">✕</button>
+    <div class="modal-header">
+      <div class="modal-logo">🔥 DealNgon247</div>
+      <h2>Đăng Nhập</h2>
+      <p>Chào mừng bạn trở lại!</p>
+    </div>
+    <div class="modal-body">
+      <div class="form-group">
+        <label>Email hoặc Tên Đăng Nhập</label>
+        <input type="text" id="loginEmail" placeholder="Nhập email/tên đăng nhập" class="form-input">
+      </div>
+      <div class="form-group">
+        <label>Mật Khẩu</label>
+        <div class="input-password">
+          <input type="password" id="loginPassword" placeholder="Nhập mật khẩu" class="form-input">
+          <button type="button" class="toggle-pw" onclick="togglePassword('loginPassword')">👁</button>
+        </div>
+      </div>
+      <div class="form-row">
+        <label class="checkbox-label">
+          <input type="checkbox"> Nhớ đăng nhập
+        </label>
+        <a href="/quen-mat-khau" class="forgot-link">Quên mật khẩu?</a>
+      </div>
+      <button class="btn-submit" onclick="handleLogin()">Đăng Nhập</button>
+      <div id="loginMsg" class="form-msg"></div>
+      <div class="modal-switch">
+        Chưa có tài khoản? <a href="#" onclick="switchModal('loginModal','registerModal')">Đăng Ký Ngay</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- REGISTER MODAL -->
+<div class="modal-overlay" id="registerModal" onclick="closeModalOutside(event, 'registerModal')">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal('registerModal')" aria-label="Đóng">✕</button>
+    <div class="modal-header">
+      <div class="modal-logo">🔥 DealNgon247</div>
+      <h2>Đăng Ký</h2>
+      <p>Tạo tài khoản để nhận deal hot mỗi ngày!</p>
+    </div>
+    <div class="modal-body">
+      <div class="form-group">
+        <label>Họ và Tên</label>
+        <input type="text" id="regName" placeholder="Nhập họ và tên" class="form-input">
+      </div>
+      <div class="form-group">
+        <label>Email</label>
+        <input type="email" id="regEmail" placeholder="Nhập địa chỉ email" class="form-input">
+      </div>
+      <div class="form-group">
+        <label>Tên Đăng Nhập</label>
+        <input type="text" id="regUsername" placeholder="Nhập tên đăng nhập" class="form-input">
+      </div>
+      <div class="form-group">
+        <label>Mật Khẩu</label>
+        <div class="input-password">
+          <input type="password" id="regPassword" placeholder="Tối thiểu 8 ký tự" class="form-input">
+          <button type="button" class="toggle-pw" onclick="togglePassword('regPassword')">👁</button>
+        </div>
+      </div>
+      <div class="form-group">
+        <label class="checkbox-label">
+          <input type="checkbox" id="regAgree"> Tôi đồng ý với <a href="/dieu-khoan-su-dung">Điều Khoản</a> và <a href="/chinh-sach-bao-mat">Chính Sách Bảo Mật</a>
+        </label>
+      </div>
+      <button class="btn-submit" onclick="handleRegister()">Đăng Ký</button>
+      <div id="registerMsg" class="form-msg"></div>
+      <div class="modal-switch">
+        Đã có tài khoản? <a href="#" onclick="switchModal('registerModal','loginModal')">Đăng Nhập</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ADMIN PANEL -->
+<div class="modal-overlay" id="adminPanel" onclick="closeModalOutside(event, 'adminPanel')">
+  <div class="modal modal-wide">
+    <button class="modal-close" onclick="closeModal('adminPanel')" aria-label="Đóng">✕</button>
+    <div class="modal-header">
+      <div class="modal-logo">⚙️ Admin Panel</div>
+      <h2>Quản Trị DealNgon247</h2>
+    </div>
+    <div class="admin-tabs">
+      <button class="admin-tab active" onclick="switchAdminTab('products')">🛍️ Sản Phẩm</button>
+      <button class="admin-tab" onclick="switchAdminTab('blog')">📝 Blog</button>
+      <button class="admin-tab" onclick="switchAdminTab('users')">👥 Users</button>
+    </div>
+    <!-- Products Tab -->
+    <div class="admin-content" id="adminProducts">
+      <h3>Thêm Sản Phẩm Mới</h3>
+      <div class="admin-form">
+        <div class="form-row-2">
+          <div class="form-group">
+            <label>Tên Sản Phẩm</label>
+            <input type="text" id="prodName" placeholder="Tên sản phẩm" class="form-input">
+          </div>
+          <div class="form-group">
+            <label>Danh Mục</label>
+            <select id="prodCat" class="form-input">
+              <option>Thời Trang Nam</option>
+              <option>Thời Trang Nữ</option>
+              <option>Đồ Gia Dụng</option>
+              <option>Đồ Công Nghệ</option>
+              <option>Làm Đẹp</option>
+              <option>Ăn Vặt</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row-2">
+          <div class="form-group">
+            <label>Giá Shopee (VNĐ)</label>
+            <input type="text" id="prodPriceShopee" placeholder="VD: 299,000" class="form-input">
+          </div>
+          <div class="form-group">
+            <label>Giá TikTok (VNĐ)</label>
+            <input type="text" id="prodPriceTiktok" placeholder="VD: 259,000" class="form-input">
+          </div>
+        </div>
+        <div class="form-row-2">
+          <div class="form-group">
+            <label>Link Shopee</label>
+            <input type="url" id="prodLinkShopee" placeholder="https://shopee.vn/..." class="form-input">
+          </div>
+          <div class="form-group">
+            <label>Link TikTok</label>
+            <input type="url" id="prodLinkTiktok" placeholder="https://tiktok.com/..." class="form-input">
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Emoji/Icon Sản Phẩm</label>
+          <input type="text" id="prodEmoji" placeholder="VD: 👟 hoặc 🎧" class="form-input">
+        </div>
+        <button class="btn-submit" onclick="addProduct()">➕ Thêm Sản Phẩm</button>
+        <div id="prodMsg" class="form-msg"></div>
+      </div>
+      <h3 style="margin-top:24px">Danh Sách Sản Phẩm</h3>
+      <div id="adminProductList" class="admin-list"></div>
+    </div>
+    <!-- Blog Tab -->
+    <div class="admin-content" id="adminBlog" style="display:none">
+      <h3>Thêm Bài Blog Mới</h3>
+      <div class="admin-form">
+        <div class="form-group">
+          <label>Tiêu Đề Bài Viết</label>
+          <input type="text" id="blogTitle" placeholder="Tiêu đề SEO-friendly" class="form-input">
+        </div>
+        <div class="form-group">
+          <label>Slug URL (tự động)</label>
+          <input type="text" id="blogSlug" placeholder="vd: top-10-ao-thun-nam-dep" class="form-input">
+        </div>
+        <div class="form-group">
+          <label>Mô Tả (Meta Description)</label>
+          <input type="text" id="blogDesc" placeholder="Mô tả ngắn 150-160 ký tự" class="form-input">
+        </div>
+        <div class="form-group">
+          <label>Nội Dung</label>
+          <textarea id="blogContent" class="form-input form-textarea" placeholder="Nội dung bài viết..." rows="5"></textarea>
+        </div>
+        <div class="form-group">
+          <label>Danh Mục Blog</label>
+          <select id="blogCat" class="form-input">
+            <option>Review Sản Phẩm</option>
+            <option>So Sánh</option>
+            <option>Hướng Dẫn Mua</option>
+            <option>Deal Hot</option>
+          </select>
+        </div>
+        <button class="btn-submit" onclick="addBlogPost()">📝 Đăng Bài Viết</button>
+        <div id="blogMsg" class="form-msg"></div>
+      </div>
+      <h3 style="margin-top:24px">Danh Sách Bài Viết</h3>
+      <div id="adminBlogList" class="admin-list"></div>
+    </div>
+    <!-- Users Tab -->
+    <div class="admin-content" id="adminUsers" style="display:none">
+      <h3>Người Dùng Đã Đăng Ký</h3>
+      <div id="adminUserList" class="admin-list"></div>
+    </div>
+  </div>
+</div>
+
+<!-- USER DASHBOARD -->
+<div class="modal-overlay" id="userDashboard" onclick="closeModalOutside(event, 'userDashboard')">
+  <div class="modal modal-wide">
+    <button class="modal-close" onclick="closeModal('userDashboard')" aria-label="Đóng">✕</button>
+    <div class="modal-header">
+      <div class="modal-logo">👤</div>
+      <h2>Tài Khoản Của Tôi</h2>
+    </div>
+    <div class="admin-tabs">
+      <button class="admin-tab active" onclick="switchUserTab('profile')">👤 Hồ Sơ</button>
+      <button class="admin-tab" onclick="switchUserTab('wishlist')">❤️ Yêu Thích</button>
+      <button class="admin-tab" onclick="switchUserTab('notifications')">🔔 Thông Báo</button>
+    </div>
+    <div class="admin-content" id="userProfile">
+      <div class="user-profile">
+        <div class="user-avatar">👤</div>
+        <div id="userProfileInfo">
+          <h3 id="userDisplayName">Tên người dùng</h3>
+          <p id="userDisplayEmail">email@example.com</p>
+          <span class="user-badge">Thành Viên</span>
+        </div>
+      </div>
+      <button class="btn-logout" onclick="handleLogout()">🚪 Đăng Xuất</button>
+    </div>
+    <div class="admin-content" id="userWishlist" style="display:none">
+      <p class="empty-msg">❤️ Bạn chưa thêm sản phẩm nào vào danh sách yêu thích.</p>
+    </div>
+    <div class="admin-content" id="userNotifications" style="display:none">
+      <div class="notif-item">🔥 Deal hot mới: Giảm 50% Tai Nghe Bluetooth!</div>
+      <div class="notif-item">🛒 Shopee Flash Sale lúc 12:00 hôm nay!</div>
+    </div>
+  </div>
+</div>
+
+<!-- SUCCESS TOAST -->
+<div class="toast" id="toast"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
